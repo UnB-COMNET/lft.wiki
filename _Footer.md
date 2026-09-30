@@ -1,2 +1,2 @@
 ---
-*Documentação oficial do Lightweight Fog Testbed (LFT) &bull; Laboratório COMNET &bull; Universidade de Brasília (UnB)*
+*Official Documentation of the Lightweight Fog Testbed (LFT) &bull; COMNET Laboratory &bull; University of Brasília (UnB)*

@@ -1,19 +1,19 @@
-## Navegação da Wiki
+## LFT Documentation
 
-- [🏠 Página Principal](Home)
-- [📦 Instalação e Requisitos](Instalacao)
-- [🏗️ Arquitetura do LFT](Arquitetura)
-- [📚 Referência Completa da API](API-Referencia)
-- [🌐 Topologias SDN](Topologias-SDN)
-- [💻 Exemplos Práticos de Código](Exemplos-de-Codigo)
-- [📡 Emulação 4G/LTE (srsRAN)](Emulacao-4G-LTE)
-- [🐳 Catálogo de Imagens Docker](Catalogo-de-Imagens-Docker)
-- [🛡️ Cenário UNBCA / CIDDS](Cenario-Seguranca-UNBCA)
-- [📊 Experimentos e Benchmarks](Experimentos-e-Benchmarks)
-- [🔧 Resolução de Problemas](Resolucao-de-Problemas)
-- [📖 Manual Completo (1 Página)](Manual-Completo)
+- [🏠 Home](Home)
+- [📦 Installation & Requirements](Installation)
+- [🏗️ LFT Architecture](Architecture)
+- [📚 Full API Reference](API-Reference)
+- [🌐 SDN Topologies](SDN-Topologies)
+- [💻 Code Examples (examples/)](Code-Examples)
+- [📊 Experiments & Benchmarks](Experiments-and-Benchmarks)
+- [🛡️ Security Scenario (UNBCA)](Security-Scenario-UNBCA)
+- [📡 4G/LTE Cellular Emulation](Wireless-4G-Emulation)
+- [🐳 Docker Image Catalog](Docker-Images)
+- [🔧 Troubleshooting & Teardown](Troubleshooting)
+- [📖 Master Manual (All-in-One)](Master-Manual)
 
 ---
 *Lightweight Fog Testbed (LFT)*<br>
-*Universidade de Brasília (UnB)*<br>
-*Laboratório COMNET*
+*University of Brasília (UnB)*<br>
+*COMNET Laboratory*
